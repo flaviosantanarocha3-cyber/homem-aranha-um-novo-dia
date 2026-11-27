@@ -173,3 +173,18 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
+document.addEventListener('DOMContentLoaded', () => {
+    const framesSpiderMan = [
+        'assets-spider-man-2/assets-spider-man/bg/imagem1 (1)-filtered (1).webp',
+        'assets-spider-man-2/assets-spider-man/bg/imagem1 (2)-filtered.webp',
+        'assets-spider-man-2/assets-spider-man/bg/imagem1 (3)-filtered.webp',
+        'assets-spider-man-2/assets-spider-man/bg/imagem1 (4)-filtered.webp',
+        'assets-spider-man-2/assets-spider-man/bg/imagem1 (5)-filtered - Copia.webp',
+        'assets-spider-man-2/assets-spider-man/bg/imagem1 (6)-filtered.webp',
+    ];
+
+    framesSpiderMan.forEach((src) => {
+        const img = new Image();
+        img.src = src;
+    });
+});
