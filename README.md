@@ -2,7 +2,7 @@
 
 Landing page temática inspirada no universo do Homem-Aranha, desenvolvida com foco em layout responsivo, animações suaves na rolagem e uma galeria interativa de vídeos em carrossel.
 
-![alt text](image.png)
+![alt text](<image (4).png>)
 
 ## Demonstração
 
@@ -43,3 +43,4 @@ Landing page temática inspirada no universo do Homem-Aranha, desenvolvida com f
     ├── section.css
     ├── footer.css
     └── responsive.css
+```
